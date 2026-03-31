@@ -77,7 +77,7 @@ const Index = () => {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-sm md:text-base font-medium tracking-[0.3em] uppercase text-primary mb-6"
           >
-            Networking & Dating for Musicians
+            Networking for Artists & Musicians
           </motion.p>
 
           <motion.h1
@@ -106,7 +106,7 @@ const Index = () => {
           className="relative z-10 flex flex-col md:flex-row items-center justify-between px-6 md:px-12 pb-8 gap-4 text-xs md:text-sm tracking-[0.15em] uppercase text-muted-foreground font-medium"
         >
           <span>Based in India</span>
-          <span>The #1 App for Indian Musicians</span>
+          <span>The #1 App for Indian Artists</span>
           <span>100+ on Waitlist</span>
         </motion.div>
       </section>
@@ -126,10 +126,10 @@ const Index = () => {
         >
           <p className="text-sm tracking-[0.3em] uppercase text-primary mb-4 font-medium">Early Access</p>
           <h2 className="text-4xl md:text-6xl font-display font-bold mb-6">
-            Join the <span className="text-gradient">Waitlist</span>
+            Join the <span className="text-gradient">Tribe</span>
           </h2>
           <p className="text-muted-foreground text-lg mb-10">
-            Be among the first musicians to experience Vibein. Get early access and shape the future of music networking in India.
+            Be among the first people to experience Vibein. Get early access and shape the future of networking in India.
           </p>
 
           {status !== "success" ? (
@@ -158,7 +158,7 @@ const Index = () => {
           )}
 
           <p className="mt-6 text-sm text-muted-foreground">
-            Join 100+ musicians already on the waitlist.
+            Join 100+ artists already on the waitlist.
           </p>
         </motion.div>
       </section>
